@@ -1,7 +1,7 @@
 # Guacamole
 ## Ingredients
 ## Instructions
-* avo
-* lemon
-* salt
+* avo (1.35)
+* lemon (0.96)
+* salt (2.00)
 ## Instructions
